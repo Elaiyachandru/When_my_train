@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>When My Train</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">🚆 When My Train</div>
+    <nav class="header-nav">
+      <button class="nav-btn active">Search</button>
+      <button class="nav-btn" id="historyToggle">Recent Routes</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1 class="hero-title">Find Your Train.</h1>
+    <p class="hero-sub">Search Indian trains by route, date &amp; time.</p>
+  </section>
+  <!-- Hidden span required by script.js — do not remove -->
+  <span id="typingText" style="display:none;"></span>
+
+  <main class="main-content">
+
+    <div class="search-card">
+      <div class="search-grid">
+        <div class="input-group">
+          <label for="fromStation">From Station</label>
+          <input type="text" id="fromStation" placeholder="e.g. Salem" autocomplete="off" />
+        </div>
+
+        <div class="swap-col">
+          <button class="swap-btn" id="swapBtn" title="Swap stations">⇄</button>
+        </div>
+
+        <div class="input-group">
+          <label for="toStation">To Station</label>
+          <input type="text" id="toStation" placeholder="e.g. Chennai" autocomplete="off" />
+        </div>
+
+        <div class="input-group">
+          <label for="journeyDate">Journey Date</label>
+          <input type="date" id="journeyDate" />
+        </div>
+
+        <div class="input-group">
+          <label for="journeyTime">After Time</label>
+          <input type="time" id="journeyTime" />
+        </div>
+      </div>
+
+      <button class="search-btn" id="searchBtn">
+        <span class="btn-content">
+          <span class="btn-icon">🔍</span>
+          <span>Search Trains</span>
+        </span>
+      </button>
+    </div>
+
+    <div class="recent-section" id="recentSection" style="display:none;">
+      <h3 class="section-title">🕒 Recent Searches</h3>
+      <div class="recent-list" id="recentList"></div>
+    </div>
+
+    <div class="loader-section" id="loaderSection" style="display:none;">
+      <div class="train-loader">
+        <div class="train-body">🚆</div>
+        <div class="track-loader">
+          <div class="rail"></div>
+          <div class="rail"></div>
+        </div>
+      </div>
+      <p class="loader-text">Searching for trains...</p>
+    </div>
+
+    <section class="results-section" id="resultsSection" style="display:none;">
+      <div class="results-header">
+        <h2 class="section-title" id="resultsTitle">Trains Found</h2>
+        <span class="results-count" id="resultsCount"></span>
+      </div>
+      <div class="results-grid" id="resultsGrid"></div>
+    </section>
+
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <div class="empty-icon">🚫</div>
+      <h3>No Trains Available</h3>
+      <p>No trains found for the selected route and date.<br/>Try adjusting your search criteria.</p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>🚆 When My Train &mdash; Indian Railway Search &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

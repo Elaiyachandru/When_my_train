@@ -1,0 +1,200 @@
+[
+  {
+    "train_name": "Kovai Express",
+    "train_number": "12675",
+    "from": "Salem",
+    "to": "Chennai",
+    "departure": "10:00 PM",
+    "arrival": "4:00 AM",
+    "duration": "6h 00m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23"],
+    "departure_time": "22:00"
+  },
+  {
+    "train_name": "Shatabdi Express",
+    "train_number": "12027",
+    "from": "Chennai",
+    "to": "Coimbatore",
+    "departure": "6:00 AM",
+    "arrival": "12:20 PM",
+    "duration": "6h 20m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "06:00"
+  },
+  {
+    "train_name": "Rajdhani Express",
+    "train_number": "12431",
+    "from": "Delhi",
+    "to": "Mumbai",
+    "departure": "4:55 PM",
+    "arrival": "8:35 AM",
+    "duration": "15h 40m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "16:55"
+  },
+  {
+    "train_name": "Duronto Express",
+    "train_number": "12213",
+    "from": "Mumbai",
+    "to": "Delhi",
+    "departure": "11:10 PM",
+    "arrival": "2:00 PM",
+    "duration": "14h 50m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20"],
+    "departure_time": "23:10"
+  },
+  {
+    "train_name": "Mysuru Express",
+    "train_number": "12007",
+    "from": "Chennai",
+    "to": "Mysuru",
+    "departure": "6:20 AM",
+    "arrival": "1:40 PM",
+    "duration": "7h 20m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "06:20"
+  },
+  {
+    "train_name": "Intercity Express",
+    "train_number": "12083",
+    "from": "Coimbatore",
+    "to": "Chennai",
+    "departure": "7:30 AM",
+    "arrival": "1:15 PM",
+    "duration": "5h 45m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "07:30"
+  },
+  {
+    "train_name": "Bangalore Express",
+    "train_number": "12657",
+    "from": "Chennai",
+    "to": "Bangalore",
+    "departure": "11:00 PM",
+    "arrival": "5:00 AM",
+    "duration": "6h 00m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "23:00"
+  },
+  {
+    "train_name": "Vaigai Express",
+    "train_number": "12635",
+    "from": "Chennai",
+    "to": "Madurai",
+    "departure": "12:30 PM",
+    "arrival": "7:45 PM",
+    "duration": "7h 15m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "12:30"
+  },
+  {
+    "train_name": "Garib Rath Express",
+    "train_number": "12909",
+    "from": "Mumbai",
+    "to": "Bangalore",
+    "departure": "6:45 PM",
+    "arrival": "8:15 AM",
+    "duration": "13h 30m",
+    "available_dates": ["2026-05-17", "2026-05-19", "2026-05-21", "2026-05-23"],
+    "departure_time": "18:45"
+  },
+  {
+    "train_name": "Navjeevan Express",
+    "train_number": "19036",
+    "from": "Ahmedabad",
+    "to": "Chennai",
+    "departure": "9:15 AM",
+    "arrival": "7:45 AM",
+    "duration": "46h 30m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19"],
+    "departure_time": "09:15"
+  },
+  {
+    "train_name": "Nilgiri Express",
+    "train_number": "12671",
+    "from": "Chennai",
+    "to": "Coimbatore",
+    "departure": "8:15 PM",
+    "arrival": "2:10 AM",
+    "duration": "5h 55m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "20:15"
+  },
+  {
+    "train_name": "Salem Express",
+    "train_number": "12677",
+    "from": "Chennai",
+    "to": "Salem",
+    "departure": "9:15 PM",
+    "arrival": "3:00 AM",
+    "duration": "5h 45m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "21:15"
+  },
+  {
+    "train_name": "Nellai Express",
+    "train_number": "12637",
+    "from": "Chennai",
+    "to": "Tirunelveli",
+    "departure": "6:45 PM",
+    "arrival": "4:30 AM",
+    "duration": "9h 45m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "18:45"
+  },
+  {
+    "train_name": "Pandian Express",
+    "train_number": "12667",
+    "from": "Chennai",
+    "to": "Madurai",
+    "departure": "9:30 PM",
+    "arrival": "4:45 AM",
+    "duration": "7h 15m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "21:30"
+  },
+  {
+    "train_name": "Brindavan Express",
+    "train_number": "12639",
+    "from": "Chennai",
+    "to": "Bangalore",
+    "departure": "7:50 AM",
+    "arrival": "1:40 PM",
+    "duration": "5h 50m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "07:50"
+  },
+  {
+    "train_name": "Yercaud Express",
+    "train_number": "16180",
+    "from": "Salem",
+    "to": "Bangalore",
+    "departure": "5:30 AM",
+    "arrival": "11:20 AM",
+    "duration": "5h 50m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+    "departure_time": "05:30"
+  },
+  {
+    "train_name": "Kanyakumari Express",
+    "train_number": "16381",
+    "from": "Mumbai",
+    "to": "Kanyakumari",
+    "departure": "12:45 PM",
+    "arrival": "6:20 AM",
+    "duration": "41h 35m",
+    "available_dates": ["2026-05-17", "2026-05-19", "2026-05-21"],
+    "departure_time": "12:45"
+  },
+  {
+    "train_name": "Coimbatore Express",
+    "train_number": "12243",
+    "from": "Coimbatore",
+    "to": "Chennai",
+    "departure": "10:45 PM",
+    "arrival": "4:30 AM",
+    "duration": "5h 45m",
+    "available_dates": ["2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21"],
+    "departure_time": "22:45"
+  }
+]
